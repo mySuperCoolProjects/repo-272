@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>272</title>
+    <meta name="google" content="notranslate" />
+    <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <form>
+        <fieldset>
+          <legend>position.</legend>
+          <trackpad-control class="trackpad-holder">
+            <div class="trackpad-controls">
+              <label for="x">x(%)</label>
+              <input id="x" type="range" min="0" max="100" step="1" />
+              <label for="y">y(%)</label>
+              <input id="y" type="range" min="0" max="100" step="1" />
+            </div>
+            <div class="trackpad">
+              <div class="trackpad-marker"></div>
+            </div>
+          </trackpad-control>
+        </fieldset>
+      </form>
+      <div class="feature-image">
+        <button
+          aria-label="Open hotspot"
+          popovertarget="hotspotPopover"
+          popovertargetaction="toggle"
+        ></button>
+        <div
+          popover="auto"
+          id="hotspotPopover"
+          class="hotspot"
+          contenteditable="true"
+        >
+          Nice details!
+        </div>
+        <img
+          src="assets/image.jpg"
+          alt
+        />
+      </div>
+    </main>
+  </body>
+</html>
